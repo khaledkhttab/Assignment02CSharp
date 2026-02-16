@@ -6,21 +6,20 @@
         {
             Console.WriteLine("Hello, World!");
             #region check if that can divided by 3 and 4
-            Console.WriteLine("Enter the num and I will chenck if that can divided by 3 and 4");
-            Console.ReadLine();
-            int num = Convert.ToInt32(Console.ReadLine());
-            if (num % 3 == 0 && num % 4 == 0)
-                Console.WriteLine("Yes");
-            else
-                Console.WriteLine("No");
+            //Console.WriteLine("Enter the num and I will chenck if that can divided by 3 and 4");
+           // Console.ReadLine();
+            //int num = Convert.ToInt32(Console.ReadLine());
+            //if (num % 3 == 0 && num % 4 == 0)
+               // Console.WriteLine("Yes");
+            //else
+               // Console.WriteLine("No");
 
-            Console.ReadLine();
-
+           // Console.ReadLine();
 
             #endregion
 
             #region positive negative
-            Console.WriteLine("Enter num I will check positive negative");
+            //Console.WriteLine("Enter num I will check positive negative");
             //int num2 = Convert.ToInt32(Console.ReadLine());
             //if (num2 > 0)
             //    Console.WriteLine("Positive");
@@ -487,36 +486,36 @@
             #endregion
 
             #region second largest element in array.
-            Console.Write("Enter the size of the array: ");
-            int n = Convert.ToInt32(Console.ReadLine());
-            int[] arr = new int[n];
+            //Console.Write("Enter the size of the array: ");
+            //int n = Convert.ToInt32(Console.ReadLine());
+           // int[] arr = new int[n];
 
-            for (int i = 0; i < n; i++)
-            {
-                Console.Write($"Enter element {i + 1}: ");
-                arr[i] = Convert.ToInt32(Console.ReadLine());
-            }
+           // for (int i = 0; i < n; i++)
+           // {
+           //     Console.Write($"Enter element {i + 1}: ");
+          //      arr[i] = Convert.ToInt32(Console.ReadLine());
+           // }
 
-            int largest = arr[0];
-            int secondLargest = int.MinValue;
+           // int largest = arr[0];
+           // int secondLargest = int.MinValue;
 
-            for (int i = 1; i < n; i++)
-            {
-                if (arr[i] > largest)
-                {
-                    secondLargest = largest;
-                    largest = arr[i];
-                }
+           // for (int i = 1; i < n; i++)
+           // {
+               // if (arr[i] > largest)
+              //  {
+              //      secondLargest = largest;
+             //       largest = arr[i];
+             //   }
 
-                else if (arr[i] > secondLargest && arr[i] < largest)
-                {
-                    secondLargest = arr[i];
-                }
-            }
-            if (secondLargest == int.MinValue)
-                Console.WriteLine("There is no second largest element.");
-            else
-                Console.WriteLine($"Second largest element: {secondLargest}");
+              //  else if (arr[i] > secondLargest && arr[i] < largest)
+              //  {
+              //      secondLargest = arr[i];
+              //  }
+           // }
+            //if (secondLargest == int.MinValue)
+              //  Console.WriteLine("There is no second largest element.");
+           // else
+             //   Console.WriteLine($"Second largest element: {secondLargest}");
 
             #endregion
 
@@ -524,5 +523,6 @@
         }
     }
 }
+
 
 
